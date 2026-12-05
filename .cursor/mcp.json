@@ -31,6 +31,14 @@
     },
     "Figma": {
       "url": "https://mcp.figma.com/mcp"
+    },
+    "Excalidraw": {
+      "command": "npx",
+      "args": ["-y", "excalidraw-mcp"]
+    },
+    "Mermaid": {
+      "command": "npx",
+      "args": ["-y", "mcp-mermaid"]
     }
   }
 }

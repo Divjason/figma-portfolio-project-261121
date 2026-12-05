@@ -1,0 +1,186 @@
+- generic [ref=e3]:
+  - banner [ref=e4]:
+    - generic [ref=e5]:
+      - heading "🎬 MoviePick" [level=1] [ref=e6] [cursor=pointer]
+      - paragraph [ref=e7]: React · TMDB · Supabase · Kakao · FastAPI · MySQL · MongoDB
+    - generic [ref=e8]:
+      - textbox "이메일" [ref=e9]
+      - textbox "비밀번호" [ref=e10]:
+        - /placeholder: 비밀번호 (6자 이상)
+      - button "로그인" [ref=e11] [cursor=pointer]
+      - button "회원가입" [ref=e12] [cursor=pointer]
+  - status [ref=e13]: 인기 영화를 살펴보세요.
+  - generic [ref=e14]:
+    - heading "영화 찾기" [level=2] [ref=e15]
+    - generic [ref=e16]:
+      - 'textbox "예: 기생충, 인셉션" [ref=e17]'
+      - button "검색" [ref=e18] [cursor=pointer]
+    - generic [ref=e37]:
+      - article [ref=e38]:
+        - 'img "어벤져스: 둠스데이 포스터" [ref=e39]'
+        - 'heading "어벤져스: 둠스데이" [level=3] [ref=e40]'
+        - paragraph [ref=e41]: ⭐ 0.0 · 2026-12-16
+        - generic [ref=e42]:
+          - button "상세" [ref=e43] [cursor=pointer]
+          - button "♡ 저장" [ref=e44] [cursor=pointer]
+      - article [ref=e45]:
+        - img "헝거게임 50번째 추첨의 날 포스터" [ref=e46]
+        - heading "헝거게임 50번째 추첨의 날" [level=3] [ref=e47]
+        - paragraph [ref=e48]: ⭐ 7.7 · 2026-11-18
+        - generic [ref=e49]:
+          - button "상세" [ref=e50] [cursor=pointer]
+          - button "♡ 저장" [ref=e51] [cursor=pointer]
+      - article [ref=e52]:
+        - img "오디세이 포스터" [ref=e53]
+        - heading "오디세이" [level=3] [ref=e54]
+        - paragraph [ref=e55]: ⭐ 8.0 · 2026-07-15
+        - generic [ref=e56]:
+          - button "상세" [ref=e57] [cursor=pointer]
+          - button "♡ 저장" [ref=e58] [cursor=pointer]
+      - article [ref=e59]:
+        - img "스트리트 파이터 포스터" [ref=e60]
+        - heading "스트리트 파이터" [level=3] [ref=e61]
+        - paragraph [ref=e62]: ⭐ 6.3 · 2026-10-13
+        - generic [ref=e63]:
+          - button "상세" [ref=e64] [cursor=pointer]
+          - button "♡ 저장" [ref=e65] [cursor=pointer]
+      - article [ref=e66]:
+        - 'img "헥스: 마녀왕국 포스터" [ref=e67]'
+        - 'heading "헥스: 마녀왕국" [level=3] [ref=e68]'
+        - paragraph [ref=e69]: ⭐ 6.0 · 2026-11-25
+        - generic [ref=e70]:
+          - button "상세" [ref=e71] [cursor=pointer]
+          - button "♡ 저장" [ref=e72] [cursor=pointer]
+      - article [ref=e73]:
+        - 'img "모스키토 볼: 전장의 마지막 터치다운 포스터" [ref=e74]'
+        - 'heading "모스키토 볼: 전장의 마지막 터치다운" [level=3] [ref=e75]'
+        - paragraph [ref=e76]: ⭐ 7.5 · 2026-10-29
+        - generic [ref=e77]:
+          - button "상세" [ref=e78] [cursor=pointer]
+          - button "♡ 저장" [ref=e79] [cursor=pointer]
+      - article [ref=e80]:
+        - 'img "스파이더맨: 브랜드 뉴 데이 포스터" [ref=e81]'
+        - 'heading "스파이더맨: 브랜드 뉴 데이" [level=3] [ref=e82]'
+        - paragraph [ref=e83]: ⭐ 8.5 · 2026-07-29
+        - generic [ref=e84]:
+          - button "상세" [ref=e85] [cursor=pointer]
+          - button "♡ 저장" [ref=e86] [cursor=pointer]
+      - article [ref=e87]:
+        - img "소셜 레코닝 포스터" [ref=e88]
+        - heading "소셜 레코닝" [level=3] [ref=e89]
+        - paragraph [ref=e90]: ⭐ 6.9 · 2026-10-07
+        - generic [ref=e91]:
+          - button "상세" [ref=e92] [cursor=pointer]
+          - button "♡ 저장" [ref=e93] [cursor=pointer]
+      - article [ref=e94]:
+        - img "유 캔 씨 에브리씽 포스터" [ref=e95]
+        - heading "유 캔 씨 에브리씽" [level=3] [ref=e96]
+        - paragraph [ref=e97]: ⭐ 8.6 · 2026-10-16
+        - generic [ref=e98]:
+          - button "상세" [ref=e99] [cursor=pointer]
+          - button "♡ 저장" [ref=e100] [cursor=pointer]
+      - article [ref=e101]:
+        - img "위커 포스터" [ref=e102]
+        - heading "위커" [level=3] [ref=e103]
+        - paragraph [ref=e104]: ⭐ 7.6 · 2026-10-21
+        - generic [ref=e105]:
+          - button "상세" [ref=e106] [cursor=pointer]
+          - button "♡ 저장" [ref=e107] [cursor=pointer]
+      - article [ref=e108]:
+        - img "스텝스 포스터" [ref=e109]
+        - heading "스텝스" [level=3] [ref=e110]
+        - paragraph [ref=e111]: ⭐ 7.1 · 2026-11-20
+        - generic [ref=e112]:
+          - button "상세" [ref=e113] [cursor=pointer]
+          - button "♡ 저장" [ref=e114] [cursor=pointer]
+      - article [ref=e115]:
+        - img "'워리어 키드' - Way of the Warrior Kid 포스터" [ref=e116]
+        - heading "'워리어 키드' - Way of the Warrior Kid" [level=3] [ref=e117]
+        - paragraph [ref=e118]: ⭐ 7.4 · 2026-11-24
+        - generic [ref=e119]:
+          - button "상세" [ref=e120] [cursor=pointer]
+          - button "♡ 저장" [ref=e121] [cursor=pointer]
+      - article [ref=e122]:
+        - 'img "듄: 파트 3 포스터" [ref=e123]'
+        - 'heading "듄: 파트 3" [level=3] [ref=e124]'
+        - paragraph [ref=e125]: ⭐ 0.0 · 2026-12-15
+        - generic [ref=e126]:
+          - button "상세" [ref=e127] [cursor=pointer]
+          - button "♡ 저장" [ref=e128] [cursor=pointer]
+      - article [ref=e129]:
+        - img "눈 속을 헤치며 포스터" [ref=e130]
+        - heading "눈 속을 헤치며" [level=3] [ref=e131]
+        - paragraph [ref=e132]: ⭐ 6.2 · 2026-11-23
+        - generic [ref=e133]:
+          - button "상세" [ref=e134] [cursor=pointer]
+          - button "♡ 저장" [ref=e135] [cursor=pointer]
+      - article [ref=e136]:
+        - img "미트 페어런츠 4 포스터" [ref=e137]
+        - heading "미트 페어런츠 4" [level=3] [ref=e138]
+        - paragraph [ref=e139]: ⭐ 7.1 · 2026-11-21
+        - generic [ref=e140]:
+          - button "상세" [ref=e141] [cursor=pointer]
+          - button "♡ 저장" [ref=e142] [cursor=pointer]
+      - article [ref=e143]:
+        - img "콰지모도, 파리의 영혼 포스터" [ref=e144]
+        - heading "콰지모도, 파리의 영혼" [level=3] [ref=e145]
+        - paragraph [ref=e146]: ⭐ 7.8 · 2026-11-27
+        - generic [ref=e147]:
+          - button "상세" [ref=e148] [cursor=pointer]
+          - button "♡ 저장" [ref=e149] [cursor=pointer]
+      - article [ref=e150]:
+        - 'img "레지던트 이블: 0번째 밤 포스터" [ref=e151]'
+        - 'heading "레지던트 이블: 0번째 밤" [level=3] [ref=e152]'
+        - paragraph [ref=e153]: ⭐ 7.5 · 2026-09-16
+        - generic [ref=e154]:
+          - button "상세" [ref=e155] [cursor=pointer]
+          - button "♡ 저장" [ref=e156] [cursor=pointer]
+      - article [ref=e157]:
+        - img "고질라 마이너스 제로 포스터" [ref=e158]
+        - heading "고질라 마이너스 제로" [level=3] [ref=e159]
+        - paragraph [ref=e160]: ⭐ 7.6 · 2026-11-03
+        - generic [ref=e161]:
+          - button "상세" [ref=e162] [cursor=pointer]
+          - button "♡ 저장" [ref=e163] [cursor=pointer]
+      - article [ref=e164]:
+        - img "완벽한 거짓말 포스터" [ref=e165]
+        - heading "완벽한 거짓말" [level=3] [ref=e166]
+        - paragraph [ref=e167]: ⭐ 7.1 · 2026-11-20
+        - generic [ref=e168]:
+          - button "상세" [ref=e169] [cursor=pointer]
+          - button "♡ 저장" [ref=e170] [cursor=pointer]
+      - article [ref=e171]:
+        - img "브리더 포스터" [ref=e172]
+        - heading "브리더" [level=3] [ref=e173]
+        - paragraph [ref=e174]: ⭐ 7.3 · 2026-10-28
+        - generic [ref=e175]:
+          - button "상세" [ref=e176] [cursor=pointer]
+          - button "♡ 저장" [ref=e177] [cursor=pointer]
+  - generic [ref=e19]:
+    - heading "내 즐겨찾기 (0)" [level=2] [ref=e20]
+    - paragraph [ref=e21]: 로그인하면 즐겨찾기를 저장할 수 있습니다.
+  - generic [ref=e22]:
+    - heading "영화관 찾기 (Kakao)" [level=2] [ref=e23]
+    - heading "지역명으로 검색" [level=3] [ref=e24]
+    - generic [ref=e25]:
+      - textbox "영화관 검색어" [ref=e26]:
+        - /placeholder: "예: 수원 영화관"
+        - text: 수원 영화관
+      - button "장소 검색" [ref=e27] [cursor=pointer]
+    - heading "📍 내 위치로 주변 영화관 찾기" [level=3] [ref=e28]
+    - generic [ref=e29]:
+      - generic [ref=e30]: 검색 반경
+      - combobox "검색 반경" [ref=e31]:
+        - option "1km"
+        - option "3km"
+        - option "5km" [selected]
+        - option "10km"
+        - option "20km"
+      - button "내 위치로 찾기" [ref=e32] [cursor=pointer]
+    - status
+  - generic [ref=e33]:
+    - heading "인기 영화 클릭 통계 (MySQL)" [level=2] [ref=e34]
+    - button "통계 새로고침" [ref=e35] [cursor=pointer]
+    - list
+    - text: MongoDB에는 각 검색·클릭 이벤트가 개별 문서로 저장됩니다.
+  - contentinfo [ref=e36]: Movie data provided by TMDB. This product uses the TMDB API but is not endorsed or certified by TMDB.

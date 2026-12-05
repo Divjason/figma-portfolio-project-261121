@@ -1,0 +1,67 @@
+flowchart LR
+  root["MoviePick"]
+  root --> home
+  root --> search
+  root --> explore
+  root --> library
+  root --> account
+
+  home["홈"]
+  search["검색"]
+  explore["탐색"]
+  library["내 저장함"]
+  account["마이페이지"]
+
+  home --> popular
+  home --> stats
+  popular["인기 영화"]
+  stats["클릭 통계"]
+  popular --> popCard["포스터 · 제목 · 평점 · 개봉일"]
+  popular --> detail
+  stats --> statItem["통계 새로고침 · 빈 목록"]
+
+  search --> query["제목 검색"]
+  search --> results["검색 결과"]
+  query --> queryItem["예시 기생충 · 검색 · 검색 완료"]
+  results --> resultCard["결과 카드 · 상세 · 저장"]
+  results --> resultNext["건수 · 0건 문장 · 다음 페이지"]
+  results --> detail
+
+  detail["영화 상세"]
+  detail --> detailNow["줄거리 · 개봉일 · 평점"]
+  detail --> detailClose["상세 닫기"]
+  detail --> detailNext["장르 · 러닝타임"]
+  detail --> detailErr["오류는 본문 밖"]
+
+  explore --> genre["장르 목록"]
+  explore --> cinema["영화관 찾기"]
+  genre --> genreItem["코미디 · 스릴러 · 드라마"]
+  cinema --> cinemaItem["지역명 · 반경 · 내 위치"]
+  cinema --> cinemaMove["메뉴 위치만 탐색으로"]
+
+  library --> fav["즐겨찾기 목록"]
+  library --> later["저장 이후"]
+  fav --> favItem["건수 0 · 로그인 안내"]
+  later --> laterLogin["로그인 후 제목"]
+  later --> laterReason["이유 한 줄"]
+
+  account --> login["로그인"]
+  account --> signup["회원가입"]
+  login --> loginItem["이메일 · 비밀번호"]
+  login --> loginGap["값이 있는 로그인"]
+  signup --> signupItem["빈 값 거절"]
+  signup --> signupGap["값이 있는 회원가입"]
+
+  classDef rootNode fill:#080F22,stroke:#FFFFFF,color:#FFFFFF
+  classDef level1 fill:#121C36,stroke:#3EE7FF,color:#FFFFFF,stroke-width:3px
+  classDef level1Next fill:#2A2416,stroke:#F5C451,color:#F5C451,stroke-width:3px
+  classDef live fill:#121C36,stroke:#3EE7FF,color:#FFFFFF
+  classDef proposal fill:#2A2416,stroke:#F5C451,color:#F5C451
+  classDef unseen fill:#243049,stroke:#93A0BA,color:#C9D4E8
+
+  class root rootNode
+  class home,search,library level1
+  class explore,account level1Next
+  class popular,stats,popCard,statItem,query,results,queryItem,resultCard,detail,detailNow,detailClose,cinema,cinemaItem,fav,favItem,login,signup,loginItem,signupItem live
+  class resultNext,detailNext,detailErr,genre,genreItem,cinemaMove,later,laterReason proposal
+  class laterLogin,loginGap,signupGap unseen

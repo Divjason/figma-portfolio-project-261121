@@ -1,0 +1,289 @@
+2026-11-28 13:59:47.405 [info] Starting Excalidraw MCP server...
+2026-11-28 13:59:47.406 [debug] Connecting to transport...
+2026-11-28 13:59:47.406 [info] Excalidraw MCP server running on stdio
+2026-11-28 13:59:47.416 [info] Listing available tools
+2026-11-28 14:25:48.283 [info] Handling tool call: get_resource
+2026-11-28 14:25:48.290 [info] Getting resource
+2026-11-28 14:29:20.807 [info] Handling tool call: create_element
+2026-11-28 14:29:20.810 [info] Creating element
+2026-11-28 14:29:21.659 [info] Handling tool call: create_element
+2026-11-28 14:29:21.662 [info] Creating element
+2026-11-28 14:30:13.345 [info] Handling tool call: create_element
+2026-11-28 14:30:13.347 [info] Creating element
+2026-11-28 14:30:13.351 [info] Handling tool call: create_element
+2026-11-28 14:30:13.351 [info] Creating element
+2026-11-28 14:30:13.738 [info] Handling tool call: create_element
+2026-11-28 14:30:13.738 [info] Creating element
+2026-11-28 14:30:14.209 [info] Handling tool call: create_element
+2026-11-28 14:30:14.209 [info] Creating element
+2026-11-28 14:30:14.725 [info] Handling tool call: create_element
+2026-11-28 14:30:14.725 [info] Creating element
+2026-11-28 14:31:37.054 [info] Handling tool call: create_element
+2026-11-28 14:31:37.059 [info] Creating element
+2026-11-28 14:31:37.475 [info] Handling tool call: create_element
+2026-11-28 14:31:37.475 [info] Creating element
+2026-11-28 14:31:38.093 [info] Handling tool call: create_element
+2026-11-28 14:31:38.093 [info] Creating element
+2026-11-28 14:31:38.637 [info] Handling tool call: create_element
+2026-11-28 14:31:38.638 [info] Creating element
+2026-11-28 14:31:39.137 [info] Handling tool call: create_element
+2026-11-28 14:31:39.137 [info] Creating element
+2026-11-28 14:31:48.600 [info] Handling tool call: create_element
+2026-11-28 14:31:48.600 [info] Creating element
+2026-11-28 14:31:48.801 [info] Handling tool call: create_element
+2026-11-28 14:31:48.801 [info] Creating element
+2026-11-28 14:31:49.200 [info] Handling tool call: create_element
+2026-11-28 14:31:49.200 [info] Creating element
+2026-11-28 14:31:49.724 [info] Handling tool call: create_element
+2026-11-28 14:31:49.724 [info] Creating element
+2026-11-28 14:31:50.292 [info] Handling tool call: create_element
+2026-11-28 14:31:50.292 [info] Creating element
+2026-11-28 14:31:50.836 [info] Handling tool call: create_element
+2026-11-28 14:31:50.837 [info] Creating element
+2026-11-28 14:31:51.360 [info] Handling tool call: create_element
+2026-11-28 14:31:51.367 [info] Creating element
+2026-11-28 14:31:51.854 [info] Handling tool call: create_element
+2026-11-28 14:31:51.854 [info] Creating element
+2026-11-28 14:31:52.416 [info] Handling tool call: create_element
+2026-11-28 14:31:52.417 [info] Creating element
+2026-11-28 14:31:52.942 [info] Handling tool call: create_element
+2026-11-28 14:31:52.942 [info] Creating element
+2026-11-28 14:31:57.628 [info] Handling tool call: create_element
+2026-11-28 14:31:57.628 [info] Creating element
+2026-11-28 14:31:57.658 [info] Handling tool call: create_element
+2026-11-28 14:31:57.659 [info] Creating element
+2026-11-28 14:31:57.941 [info] Handling tool call: create_element
+2026-11-28 14:31:57.941 [info] Creating element
+2026-11-28 14:31:58.517 [info] Handling tool call: create_element
+2026-11-28 14:31:58.518 [info] Creating element
+2026-11-28 14:31:59.028 [info] Handling tool call: create_element
+2026-11-28 14:31:59.029 [info] Creating element
+2026-11-28 14:31:59.554 [info] Handling tool call: create_element
+2026-11-28 14:31:59.554 [info] Creating element
+2026-11-28 14:32:00.056 [info] Handling tool call: create_element
+2026-11-28 14:32:00.056 [info] Creating element
+2026-11-28 14:32:00.627 [info] Handling tool call: create_element
+2026-11-28 14:32:00.627 [info] Creating element
+2026-11-28 14:32:01.179 [info] Handling tool call: create_element
+2026-11-28 14:32:01.179 [info] Creating element
+2026-11-28 14:32:01.738 [info] Handling tool call: create_element
+2026-11-28 14:32:01.738 [info] Creating element
+2026-11-28 14:32:07.875 [info] Handling tool call: create_element
+2026-11-28 14:32:07.878 [info] Creating element
+2026-11-28 14:32:08.025 [info] Handling tool call: create_element
+2026-11-28 14:32:08.025 [info] Creating element
+2026-11-28 14:32:08.516 [info] Handling tool call: create_element
+2026-11-28 14:32:08.516 [info] Creating element
+2026-11-28 14:32:09.112 [info] Handling tool call: create_element
+2026-11-28 14:32:09.112 [info] Creating element
+2026-11-28 14:32:09.645 [info] Handling tool call: create_element
+2026-11-28 14:32:09.645 [info] Creating element
+2026-11-28 14:32:10.271 [info] Handling tool call: create_element
+2026-11-28 14:32:10.271 [info] Creating element
+2026-11-28 14:32:10.809 [info] Handling tool call: create_element
+2026-11-28 14:32:10.810 [info] Creating element
+2026-11-28 14:32:11.333 [info] Handling tool call: create_element
+2026-11-28 14:32:11.333 [info] Creating element
+2026-11-28 14:32:11.745 [info] Handling tool call: create_element
+2026-11-28 14:32:11.752 [info] Creating element
+2026-11-28 14:32:12.154 [info] Handling tool call: create_element
+2026-11-28 14:32:12.154 [info] Creating element
+2026-11-28 14:32:12.588 [info] Handling tool call: create_element
+2026-11-28 14:32:12.588 [info] Creating element
+2026-11-28 14:32:30.278 [info] Handling tool call: update_element
+2026-11-28 14:32:30.284 [error] Error handling tool call: keyValidator._parse is not a function
+2026-11-28 14:32:30.354 [info] Handling tool call: create_element
+2026-11-28 14:32:30.355 [info] Creating element
+2026-11-28 14:32:30.458 [info] Handling tool call: create_element
+2026-11-28 14:32:30.458 [info] Creating element
+2026-11-28 14:32:30.459 [info] Handling tool call: create_element
+2026-11-28 14:32:30.459 [info] Creating element
+2026-11-28 14:32:30.460 [info] Handling tool call: create_element
+2026-11-28 14:32:30.461 [info] Creating element
+2026-11-28 14:32:30.529 [info] Handling tool call: create_element
+2026-11-28 14:32:30.530 [info] Creating element
+2026-11-28 14:32:30.651 [info] Handling tool call: create_element
+2026-11-28 14:32:30.651 [info] Creating element
+2026-11-28 14:32:30.687 [info] Handling tool call: create_element
+2026-11-28 14:32:30.687 [info] Creating element
+2026-11-28 14:32:35.175 [info] Handling tool call: delete_element
+2026-11-28 14:32:35.202 [info] Handling tool call: create_element
+2026-11-28 14:32:35.203 [info] Creating element
+2026-11-28 14:32:35.243 [info] Handling tool call: get_resource
+2026-11-28 14:32:35.243 [info] Getting resource
+2026-11-28 17:11:45.831 [info] Handling tool call: get_resource
+2026-11-28 17:11:45.839 [info] Getting resource
+2026-11-28 17:14:14.541 [info] Handling tool call: create_element
+2026-11-28 17:14:14.547 [info] Creating element
+2026-11-28 17:14:14.860 [info] Handling tool call: create_element
+2026-11-28 17:14:14.860 [info] Creating element
+2026-11-28 17:14:15.446 [info] Handling tool call: create_element
+2026-11-28 17:14:15.452 [info] Creating element
+2026-11-28 17:14:15.846 [info] Handling tool call: create_element
+2026-11-28 17:14:15.846 [info] Creating element
+2026-11-28 17:14:16.030 [info] Handling tool call: create_element
+2026-11-28 17:14:16.030 [info] Creating element
+2026-11-28 17:14:16.474 [info] Handling tool call: create_element
+2026-11-28 17:14:16.474 [info] Creating element
+2026-11-28 17:14:16.893 [info] Handling tool call: create_element
+2026-11-28 17:14:16.895 [info] Creating element
+2026-11-28 17:14:17.640 [info] Handling tool call: create_element
+2026-11-28 17:14:17.640 [info] Creating element
+2026-11-28 17:14:17.785 [info] Handling tool call: create_element
+2026-11-28 17:14:17.785 [info] Creating element
+2026-11-28 17:14:21.337 [info] Handling tool call: create_element
+2026-11-28 17:14:21.337 [info] Creating element
+2026-11-28 17:14:21.913 [info] Handling tool call: create_element
+2026-11-28 17:14:21.914 [info] Creating element
+2026-11-28 17:14:22.437 [info] Handling tool call: create_element
+2026-11-28 17:14:22.437 [info] Creating element
+2026-11-28 17:14:22.919 [info] Handling tool call: create_element
+2026-11-28 17:14:22.920 [info] Creating element
+2026-11-28 17:14:23.347 [info] Handling tool call: create_element
+2026-11-28 17:14:23.347 [info] Creating element
+2026-11-28 17:14:24.061 [info] Handling tool call: create_element
+2026-11-28 17:14:24.062 [info] Creating element
+2026-11-28 17:14:24.412 [info] Handling tool call: create_element
+2026-11-28 17:14:24.412 [info] Creating element
+2026-11-28 17:14:24.645 [info] Handling tool call: create_element
+2026-11-28 17:14:24.645 [info] Creating element
+2026-11-28 17:14:25.069 [info] Handling tool call: create_element
+2026-11-28 17:14:25.069 [info] Creating element
+2026-11-28 17:14:30.962 [info] Handling tool call: create_element
+2026-11-28 17:14:30.963 [info] Creating element
+2026-11-28 17:14:30.992 [info] Handling tool call: create_element
+2026-11-28 17:14:30.992 [info] Creating element
+2026-11-28 17:14:31.343 [info] Handling tool call: create_element
+2026-11-28 17:14:31.343 [info] Creating element
+2026-11-28 17:14:31.720 [info] Handling tool call: create_element
+2026-11-28 17:14:31.720 [info] Creating element
+2026-11-28 17:14:31.955 [info] Handling tool call: create_element
+2026-11-28 17:14:31.955 [info] Creating element
+2026-11-28 17:14:32.401 [info] Handling tool call: create_element
+2026-11-28 17:14:32.401 [info] Creating element
+2026-11-28 17:14:33.064 [info] Handling tool call: create_element
+2026-11-28 17:14:33.064 [info] Creating element
+2026-11-28 17:14:33.289 [info] Handling tool call: create_element
+2026-11-28 17:14:33.289 [info] Creating element
+2026-11-28 17:14:33.939 [info] Handling tool call: create_element
+2026-11-28 17:14:33.940 [info] Creating element
+2026-11-28 17:14:34.334 [info] Handling tool call: create_element
+2026-11-28 17:14:34.334 [info] Creating element
+2026-11-28 17:14:34.527 [info] Handling tool call: create_element
+2026-11-28 17:14:34.527 [info] Creating element
+2026-11-28 17:14:35.021 [info] Handling tool call: create_element
+2026-11-28 17:14:35.021 [info] Creating element
+2026-11-28 17:14:43.311 [info] Handling tool call: create_element
+2026-11-28 17:14:43.311 [info] Creating element
+2026-11-28 17:14:43.313 [info] Handling tool call: create_element
+2026-11-28 17:14:43.313 [info] Creating element
+2026-11-28 17:14:43.534 [info] Handling tool call: create_element
+2026-11-28 17:14:43.534 [info] Creating element
+2026-11-28 17:14:43.543 [info] Handling tool call: create_element
+2026-11-28 17:14:43.543 [info] Creating element
+2026-11-28 17:14:43.561 [info] Handling tool call: create_element
+2026-11-28 17:14:43.561 [info] Creating element
+2026-11-28 17:14:43.651 [info] Handling tool call: create_element
+2026-11-28 17:14:43.651 [info] Creating element
+2026-11-28 17:14:44.279 [info] Handling tool call: create_element
+2026-11-28 17:14:44.279 [info] Creating element
+2026-11-28 17:14:44.568 [info] Handling tool call: create_element
+2026-11-28 17:14:44.568 [info] Creating element
+2026-11-28 17:14:44.945 [info] Handling tool call: create_element
+2026-11-28 17:14:44.945 [info] Creating element
+2026-11-28 17:14:45.544 [info] Handling tool call: create_element
+2026-11-28 17:14:45.544 [info] Creating element
+2026-11-28 17:14:45.830 [info] Handling tool call: create_element
+2026-11-28 17:14:45.831 [info] Creating element
+2026-11-28 17:14:46.244 [info] Handling tool call: create_element
+2026-11-28 17:14:46.244 [info] Creating element
+2026-11-28 17:14:46.695 [info] Handling tool call: create_element
+2026-11-28 17:14:46.695 [info] Creating element
+2026-11-28 17:14:47.200 [info] Handling tool call: create_element
+2026-11-28 17:14:47.200 [info] Creating element
+2026-11-28 17:14:54.885 [info] Handling tool call: create_element
+2026-11-28 17:14:54.885 [info] Creating element
+2026-11-28 17:14:54.888 [info] Handling tool call: create_element
+2026-11-28 17:14:54.888 [info] Creating element
+2026-11-28 17:14:55.074 [info] Handling tool call: create_element
+2026-11-28 17:14:55.074 [info] Creating element
+2026-11-28 17:14:55.831 [info] Handling tool call: create_element
+2026-11-28 17:14:55.831 [info] Creating element
+2026-11-28 17:14:56.209 [info] Handling tool call: create_element
+2026-11-28 17:14:56.209 [info] Creating element
+2026-11-28 17:14:56.408 [info] Handling tool call: create_element
+2026-11-28 17:14:56.408 [info] Creating element
+2026-11-28 17:14:57.075 [info] Handling tool call: create_element
+2026-11-28 17:14:57.075 [info] Creating element
+2026-11-28 17:14:57.766 [info] Handling tool call: create_element
+2026-11-28 17:14:57.766 [info] Creating element
+2026-11-28 17:14:58.157 [info] Handling tool call: create_element
+2026-11-28 17:14:58.157 [info] Creating element
+2026-11-28 17:14:58.414 [info] Handling tool call: create_element
+2026-11-28 17:14:58.414 [info] Creating element
+2026-11-28 17:14:59.049 [info] Handling tool call: create_element
+2026-11-28 17:14:59.049 [info] Creating element
+2026-11-28 17:14:59.445 [info] Handling tool call: create_element
+2026-11-28 17:14:59.445 [info] Creating element
+2026-11-28 17:14:59.642 [info] Handling tool call: create_element
+2026-11-28 17:14:59.642 [info] Creating element
+2026-11-28 17:15:00.059 [info] Handling tool call: create_element
+2026-11-28 17:15:00.060 [info] Creating element
+2026-11-28 17:15:04.948 [info] Handling tool call: create_element
+2026-11-28 17:15:04.949 [info] Creating element
+2026-11-28 17:15:04.949 [info] Handling tool call: create_element
+2026-11-28 17:15:04.949 [info] Creating element
+2026-11-28 17:15:05.265 [info] Handling tool call: create_element
+2026-11-28 17:15:05.265 [info] Creating element
+2026-11-28 17:15:05.674 [info] Handling tool call: create_element
+2026-11-28 17:15:05.674 [info] Creating element
+2026-11-28 17:15:05.844 [info] Handling tool call: create_element
+2026-11-28 17:15:05.844 [info] Creating element
+2026-11-28 17:15:06.305 [info] Handling tool call: create_element
+2026-11-28 17:15:06.305 [info] Creating element
+2026-11-28 17:15:06.953 [info] Handling tool call: create_element
+2026-11-28 17:15:06.953 [info] Creating element
+2026-11-28 17:15:07.115 [info] Handling tool call: create_element
+2026-11-28 17:15:07.115 [info] Creating element
+2026-11-28 17:15:07.509 [info] Handling tool call: create_element
+2026-11-28 17:15:07.509 [info] Creating element
+2026-11-28 17:15:08.146 [info] Handling tool call: create_element
+2026-11-28 17:15:08.146 [info] Creating element
+2026-11-28 17:15:08.349 [info] Handling tool call: create_element
+2026-11-28 17:15:08.349 [info] Creating element
+2026-11-28 17:15:08.802 [info] Handling tool call: create_element
+2026-11-28 17:15:08.802 [info] Creating element
+2026-11-28 17:15:20.948 [info] Handling tool call: update_element
+2026-11-28 17:15:20.953 [error] Error handling tool call: keyValidator._parse is not a function
+2026-11-28 17:15:21.189 [info] Handling tool call: update_element
+2026-11-28 17:15:21.189 [error] Error handling tool call: keyValidator._parse is not a function
+2026-11-28 17:15:21.565 [info] Handling tool call: create_element
+2026-11-28 17:15:21.566 [info] Creating element
+2026-11-28 17:15:21.794 [info] Handling tool call: create_element
+2026-11-28 17:15:21.794 [info] Creating element
+2026-11-28 17:15:22.360 [info] Handling tool call: create_element
+2026-11-28 17:15:22.361 [info] Creating element
+2026-11-28 17:15:22.742 [info] Handling tool call: create_element
+2026-11-28 17:15:22.742 [info] Creating element
+2026-11-28 17:15:22.906 [info] Handling tool call: create_element
+2026-11-28 17:15:22.906 [info] Creating element
+2026-11-28 17:15:23.333 [info] Handling tool call: create_element
+2026-11-28 17:15:23.333 [info] Creating element
+2026-11-28 17:15:23.776 [info] Handling tool call: create_element
+2026-11-28 17:15:23.777 [info] Creating element
+2026-11-28 17:15:24.224 [info] Handling tool call: create_element
+2026-11-28 17:15:24.224 [info] Creating element
+2026-11-28 17:15:24.739 [info] Handling tool call: create_element
+2026-11-28 17:15:24.739 [info] Creating element
+2026-12-03 13:04:30.090 [info] Starting Excalidraw MCP server...
+2026-12-03 13:04:30.092 [debug] Connecting to transport...
+2026-12-03 13:04:30.093 [info] Excalidraw MCP server running on stdio
+2026-12-03 13:04:30.108 [info] Listing available tools
+2026-12-04 22:18:30.499 [info] Starting Excalidraw MCP server...
+2026-12-04 22:18:30.500 [debug] Connecting to transport...
+2026-12-04 22:18:30.501 [info] Excalidraw MCP server running on stdio
+2026-12-04 22:18:30.514 [info] Listing available tools
+2026-12-05 09:40:55.156 [info] Starting Excalidraw MCP server...
+2026-12-05 09:40:55.158 [debug] Connecting to transport...
+2026-12-05 09:40:55.158 [info] Excalidraw MCP server running on stdio
+2026-12-05 09:40:55.169 [info] Listing available tools

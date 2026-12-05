@@ -1,0 +1,70 @@
+flowchart TD
+  start([MoviePick 열기]) --> home["홈 화면. 상태: 인기 영화를 살펴보세요. 카드 20장"]
+  home --> entry{이 화면에서 무엇을 하는가}
+  entry -->|제목 검색| query["검색창에 제목 입력"]
+  entry -->|인기 카드| browse["인기 카드 목록을 본다"]
+  entry -->|통계 새로고침| stats["통계 새로고침"]
+  query --> searched["검색 실행. 주소는 홈과 같다"]
+  searched --> found{카드가 1장 이상인가}
+  found -->|Yes| results["검색 결과. 상태: 검색 완료"]
+  found -->|No| empty["카드 0장. 상태: 검색 완료. 없음 문구 없음"]
+  empty --> retrySearch{검색어를 바꾸는가}
+  retrySearch -->|Yes| query
+  retrySearch -->|No| titleClick["제목 MoviePick 클릭"]
+  titleClick --> home
+  results --> nextAct{다음 행동}
+  browse --> nextAct
+  nextAct -->|상세| detail["같은 페이지 상세. 줄거리, 개봉일, 평점, 상세 닫기"]
+  nextAct -->|저장| save["카드의 저장"]
+  nextAct -->|제목| titleClick
+  detail --> clickSaved{클릭 기록이 저장됐는가}
+  clickSaved -->|No| clickFail["상태: 클릭 저장 실패. MySQL 호스트 오류. 상세 본문은 남음"]
+  clickSaved -->|Yes| clickOk["성공 응답은 이번 세션에서 확인하지 못함"]
+  clickFail --> inView{상세 제목이 뷰포트 안인가}
+  clickOk --> inView
+  inView -->|Yes| readDetail["제목과 줄거리를 읽음"]
+  inView -->|No| mustScroll["인기 20장. 제목 viewport top 1892. 뷰포트 900"]
+  mustScroll --> readDetail
+  readDetail --> closeAsk{상세를 닫는가}
+  closeAsk -->|Yes| closed["상세 사라짐. 카드 유지. 오류 문구는 남음"]
+  closeAsk -->|No| nextAct
+  closed --> nextAct
+  save --> authed{로그인되어 있는가}
+  authed -->|No| blocked["즐겨찾기를 사용하려면 로그인하세요. 목록 0"]
+  authed -->|Yes| saved["로그인 후 저장 성공은 미실행"]
+  blocked --> authAsk{인증을 시도하는가}
+  authAsk -->|로그인| loginFields{이메일과 비밀번호가 있는가}
+  authAsk -->|회원가입| signupFields{이메일과 비밀번호가 있는가}
+  authAsk -->|No| nextAct
+  loginFields -->|No| loginFail["missing email or phone. POST 400"]
+  loginFields -->|Yes| loginPass["값이 있는 로그인은 미실행"]
+  signupFields -->|No| signupFail["Anonymous sign-ins are disabled. POST 422"]
+  signupFields -->|Yes| signupPass["값이 있는 회원가입은 미실행"]
+  loginFail --> fixLogin{입력을 고쳐 다시 시도하는가}
+  signupFail --> fixSignup{입력을 고쳐 다시 시도하는가}
+  fixLogin -->|Yes| loginFields
+  fixLogin -->|No| nextAct
+  fixSignup -->|Yes| signupFields
+  fixSignup -->|No| nextAct
+  stats --> statsOk{통계 조회가 성공했는가}
+  statsOk -->|No| statsFail["MySQL 조회 실패. 목록 비어 있음. GET 503"]
+  statsOk -->|Yes| statsGood["성공 목록은 이번 세션에서 확인하지 못함"]
+  statsFail --> statsAgain{같은 버튼을 다시 누르는가}
+  statsAgain -->|Yes| stats
+  statsAgain -->|No| home
+  empty -.-> improveEmpty["개선안. 0건 문장과 건수"]
+  results -.-> improveCount["개선안. 화면 건수와 다음 페이지"]
+  home -.-> improveGenre["개선안. 제목 검색과 분리된 장르 목록"]
+  detail -.-> improveMeta["개선안. 장르와 러닝타임 라벨"]
+  mustScroll -.-> improveView["개선안. 상세를 뷰포트 안에"]
+  clickFail -.-> improveSplit["개선안. 오류를 본문과 다른 자리"]
+  blocked -.-> improveKeep["개선안. 안내에 저장하려던 제목"]
+  saved -.-> improveReason["개선안. 이유 한 줄. 화면 미확인"]
+  classDef confirmed fill:#121C36,stroke:#3EE7FF,color:#FFFFFF
+  classDef decision fill:#1A2744,stroke:#F5C451,color:#FFFFFF
+  classDef proposal fill:#2A2416,stroke:#F5C451,color:#F5C451
+  classDef unseen fill:#243049,stroke:#93A0BA,color:#C9D4E8
+  class start,home,query,browse,searched,results,empty,titleClick,detail,clickFail,mustScroll,readDetail,closed,save,blocked,loginFail,signupFail,stats,statsFail confirmed
+  class entry,found,retrySearch,nextAct,clickSaved,inView,closeAsk,authed,authAsk,loginFields,signupFields,fixLogin,fixSignup,statsOk,statsAgain decision
+  class improveEmpty,improveCount,improveGenre,improveMeta,improveView,improveSplit,improveKeep,improveReason proposal
+  class clickOk,saved,loginPass,signupPass,statsGood unseen

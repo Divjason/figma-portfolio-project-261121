@@ -1,0 +1,45 @@
+- generic [ref=e3] [box=0,0,390,1292]:
+  - banner [ref=e4] [box=12,12,366,286]:
+    - generic [ref=e5] [box=12,12,366,113]:
+      - heading "🎬 MoviePick" [level=1] [ref=e6] [cursor=pointer] [box=12,12,366,48]
+      - paragraph [ref=e7] [box=12,73,366,39]: React · TMDB · Supabase · Kakao · FastAPI · MySQL · MongoDB
+    - generic [ref=e8] [box=12,149,366,130]:
+      - textbox "이메일" [ref=e9] [box=12,149,366,39]
+      - textbox "비밀번호" [ref=e10] [box=12,196,366,39]:
+        - /placeholder: 비밀번호 (6자 이상)
+      - button "로그인" [ref=e11] [cursor=pointer] [box=12,243,65,36]
+      - button "회원가입" [ref=e12] [cursor=pointer] [box=85,243,76,36]
+  - status [ref=e13] [box=12,314,366,24]: 인기 영화를 살펴보세요.
+  - generic [ref=e14] [box=12,366,366,151]:
+    - heading "영화 찾기" [level=2] [ref=e15] [box=33,387,324,36]
+    - generic [ref=e16] [box=33,439,324,39]:
+      - 'textbox "예: 기생충, 인셉션" [ref=e17] [box=33,439,263,39]'
+      - button "검색" [ref=e18] [cursor=pointer] [box=304,441,53,36]
+  - generic [ref=e19] [box=12,545,366,134]:
+    - heading "내 즐겨찾기 (0)" [level=2] [ref=e20] [box=33,566,324,36]
+    - paragraph [ref=e21] [box=33,618,324,24]: 로그인하면 즐겨찾기를 저장할 수 있습니다.
+  - generic [ref=e22] [box=12,707,366,245]:
+    - heading "영화관 찾기 (Kakao)" [level=2] [ref=e23] [box=33,728,324,36]
+    - heading "지역명으로 검색" [level=3] [ref=e24] [box=33,780,324,23]
+    - generic [ref=e25] [box=33,805,324,39]:
+      - textbox "영화관 검색어" [ref=e26] [box=33,805,236,39]:
+        - /placeholder: "예: 수원 영화관"
+        - text: 수원 영화관
+      - button "장소 검색" [ref=e27] [cursor=pointer] [box=277,806,80,36]
+    - heading "📍 내 위치로 주변 영화관 찾기" [level=3] [ref=e28] [box=33,852,324,23]
+    - generic [ref=e29] [box=33,876,324,39]:
+      - generic [ref=e30] [box=33,884,60,24]: 검색 반경
+      - combobox "검색 반경" [ref=e31] [box=101,876,71,39]:
+        - option "1km" [box=0,0,0,0]
+        - option "3km" [box=0,0,0,0]
+        - option "5km" [selected] [box=0,0,0,0]
+        - option "10km" [box=0,0,0,0]
+        - option "20km" [box=0,0,0,0]
+      - button "내 위치로 찾기" [ref=e32] [cursor=pointer] [box=180,878,107,36]
+    - status [box=33,931,324,0]
+  - generic [ref=e33] [box=12,980,366,194]:
+    - heading "인기 영화 클릭 통계 (MySQL)" [level=2] [ref=e34] [box=33,1001,324,36]
+    - button "통계 새로고침" [ref=e35] [cursor=pointer] [box=33,1053,103,36]
+    - list [box=33,1105,324,0]
+    - text: MongoDB에는 각 검색·클릭 이벤트가 개별 문서로 저장됩니다.
+  - contentinfo [ref=e36] [box=12,1209,366,36]: Movie data provided by TMDB. This product uses the TMDB API but is not endorsed or certified by TMDB.
